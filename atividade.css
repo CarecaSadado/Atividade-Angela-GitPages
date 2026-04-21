@@ -1,0 +1,164 @@
+:root {
+    --primary: #2c3e50;
+    --accent: #e74c3c;
+    --bg: #f0f2f5;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    margin: 0;
+    padding-bottom: 50px;
+}
+
+.main-header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+    color: white;
+}
+
+.diary-container {
+    max-width: 1200px;
+    margin: -30px auto 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
+
+.diary-card {
+    background: var(--white);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.diary-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.diary-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.diary-card:hover img {
+    transform: scale(1.1);
+}
+
+.card-info {
+    padding: 20px;
+}
+
+.tag {
+    background: var(--accent);
+    color: white;
+    font-size: 0.7rem;
+    padding: 4px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.card-info h3 {
+    margin: 15px 0 10px;
+    color: var(--primary);
+}
+
+.card-info p {
+    color: #666;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+    button {
+        background-color: #331f19;
+        color: #f4f0ea;
+        padding: 0.5rem 1rem;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 1rem;
+        margin-top: 1rem;
+    }
+
+    button:hover {
+        background-color: #b41e049d;
+    }
+
+    #botaoMudarCor {
+        margin-top: 2rem;
+    }
+
+    #aprendizado {
+        margin-top: 2rem;
+        text-align: center;
+        font-size: 2rem;
+        color: #333;
+    }
+
+  #menu-icon {
+    font-size: 2rem;
+    cursor: pointer;
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    color: rgb(7, 76, 116);
+
+    
+    
+
+  }
+  #menu-icon:hover {
+    color: #b41e049d;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+
+  }
+  
+  
+  #user-icon {
+    font-size: 2rem;
+    cursor: pointer;
+    position: absolute;
+    top: 5rem   ;
+    left: 2rem;
+    gap: 1rem;
+    color: rgb(7, 76, 116);
+  }
+  
+  #user-icon:hover {
+    color: #b41e049d;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: rotate(-10deg);
+    }
+    to {
+      opacity: 10;
+      transform: rotate(360deg);
+    }
+  }
+  
+  #menu-icon, #user-icon {
+    animation: fadeIn 0.5s ease-in;
+  }
+  
+  #franquias-link {
+    top: 2rem;
+    right: 2rem;
+     left: 50%;
+    font-size: 1.2rem;
+  }
+  
+ 
